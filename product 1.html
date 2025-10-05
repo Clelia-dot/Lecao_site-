@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header class="header-product">
+
+        <a href="../index.html">
+            <img src="../img/logo/Lécao vert.png" alt="logolecao" class="logo"></a>
+        <a href="../index.html" class="menu">ACCEUIL</a>
+        <a href="../index.html" class="menu">NOTRE HISTOIRE</a>
+        <a href="" class="menu">CHOCOLAT</a>
+        <a href="../pages/personnalisation.html" class="menu">PERSONNALISATION CHOCOLAT</a>
+        <a href="" class="menu">CONTACT</a>
+
+        <div class="search_bloc-product">
+            <input type="text" class="search_input" placeholder="recherche produits">
+            <img src="../img/icons/recherche.png" alt=".icon" class="icon_search">
+        </div>
+        <img src="../img/icons/Panier vert.png" alt=".icon" class="icon_panier">
+
+
+
+    </header>
+    <main>
+    </main>
+    <div class="info-product">
+        <img src="../img/image/FICHE PRODUIT NVX.jpg" alt="fiche produit">
+        <div class="info-product-txt">
+            <h2>Tablette de chocolat au lait 100% Cacao Ivoirien</h2>
+            <div class="product-desc-bloc">
+                <hr>
+                <p id="" class="text-description-produit">Confectionné à partir de Cacao 100 % ivoirien, découvrez la tablette de chocolat, au  goût onctueux pour régaler les papilles des passionnés de chocolat, 
+                et vous fait voyager directement en Côte d'ivoire pays du cacao.
+                </p>
+                <hr>
+            </div>
+            <p id="" class="text-prix">Prix: 3.00€</p>
+            <div     class="bloc-numcart_container">
+                <p  id="" class="text-quantite">Quantité :</p>
+                <div class="bloc-numcart">
+                    <button id="moins_btn">-</button>
+                    <div class="quantite-texte">
+
+                        <p id="quatity" class="">1</p>
+                    </div>
+                    <button id="plus_btn">+</button>
+                </div>
+                <div class="text-livraison"></div>
+                    <p id="text"></p> Livraisons disponibles pour ce produit<br>
+                        <li>Livraison à domicile<br>
+                        <li>Livraison par coursier<br></li>
+                        <li>Habituellement prête en 24 heures</li>
+                    </p>
+            <div class="ingredient-product">
+                <hr>
+                <p id="ingredient-composition_tiroire" class="ingredient-composition" style=" cursor: pointer;"> INGRÉDIENT ET COMPOSITION ⏷</p>
+                <p id="ingredient-composition" class="ingredient-composition" style="display: none;">Ingrédients : cacao issue de Côte D'ivoire, lait entier, vanille .</p> 
+                <hr> 
+            <div class="bloc-button">
+                <button>Ajouter au panier</button>
+                <button>Personnalisation Chocolat</button>
+            </div>
+
+        </div>
+    </div>
+    </div>
+
+    </div>
+
+    </div>
+    </section>
+    <footer>
+        <div class="footer_bloc">
+            <img src="../img/logo/logo lécao blanc.png" alt="logolecao" class="logo">
+            <nav class="footer-icone">
+                <img src="../img/Icons/instagram (3).png" alt="logolecao" class="logo">
+                <img src="../img/Icons/facebook (2).png" alt="Icons" class="facebook">
+        </div>
+
+        <div class="footer_bloc">
+            <a href="" class=menu>Information</a> <br>
+            <a href="" class=menu> À propos</a>
+            </nav>
+        </div>
+        <div class="footer-line"></div>
+        <div class="footer_bloc">
+            <a href="" class=menu>La Gamme des chocolats</a> <br>
+            <a href="" class=menu>Témoignage planteurs de cacao</a> <br>
+            <a href="../pages/personnalisation.html" class=menu>Personnalisation chocolat</a>
+        </div>
+        <div class="footer-line"></div>
+        <div class="footer_bloc">
+           <a href="" class=menu>Contactez-nous</a> <br>
+            <a href="" class=menu>Formulaire de contact</a> <br>
+        </div> 
+    </footer>
+    </main>
+
+    </div>
+    <script>
+        const plusBtn = document.getElementById('plus_btn');
+        const moinsBtn = document.getElementById('moins_btn');
+        const quantityText = document.getElementById('quatity');
+
+        let quantity = 1;
+
+        plusBtn.addEventListener('click', () => {
+            quantity++;
+            quantityText.textContent = quantity;
+        });
+
+        moinsBtn.addEventListener('click', () => {
+            if (quantity > 1) {
+                quantity--;
+                quantityText.textContent = quantity;
+            }
+        });
+
+        const ingredientTiroire = document.getElementById('ingredient-composition_tiroire');
+        ingredientTiroire.addEventListener('click', () => {
+            const ingredientComposition = document.getElementById('ingredient-composition');
+            if (ingredientComposition.style.display === 'none' || ingredientComposition.style.display === '') {
+                ingredientComposition.style.display = 'block';
+            } else {
+                ingredientComposition.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+
+</html>
